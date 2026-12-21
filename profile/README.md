@@ -24,7 +24,7 @@ We work with laboratories and engineering teams on [applied projects](https://an
 | :--- | :--- |
 | **[Link](https://animusosc.com/link/)** | A private mesh network that connects the devices you trust. |
 | **[Space](https://animusosc.com/about/space/)** | A personal workspace for files, notes, media and calendars on your own devices. |
-| **[Argus](https://github.com/Animus-OSC/argus-open)** | Software testing tools that record each step so engineers can verify the outcome. |
+| **[Argus](https://github.com/Animus-OSC/argus-connection)** | Software testing tools that record each step so engineers can verify the outcome. |
 | **[Advanture](https://animusosc.com/expedition/)** | An interactive journey through stars, nebulae and galaxies mapped from astronomical data. |
 | **[Contour](https://animusosc.com/space/contour/)** | A single chat where you can work with several AI models on code, documents and media. |
 | **[Luka](https://github.com/Animus-OSC/luka-sdk)** | Tools for tracking and reproducing machine learning experiments. |
@@ -34,7 +34,7 @@ We work with laboratories and engineering teams on [applied projects](https://an
 
 | Repository | Engineering focus |
 | :--- | :--- |
-| **[argus-open](https://github.com/Animus-OSC/argus-open)** | A Go test runner for Linux. It runs predefined Python tests offline in an isolated environment and records each result in a local ledger. |
+| **[argus-connection](https://github.com/Animus-OSC/argus-connection)** | A Go test runner for Linux. It runs predefined Python tests offline in an isolated environment and records each result in a local ledger. |
 | **[argus-sdk](https://github.com/Animus-OSC/argus-sdk)** | A dependency-free Python package with versioned JSON schemas for Argus tasks, execution plans, run receipts and outcomes. |
 | **[luka-sdk](https://github.com/Animus-OSC/luka-sdk)** | A typed Python client for machine learning pipelines. It tracks dataset versions, dispatches runs and streams metrics and artifacts. |
 | **[.github](https://github.com/Animus-OSC/.github)** | The ANIMUS OSC profile and shared guidelines for contributing code, reporting vulnerabilities privately and requesting technical support. |
