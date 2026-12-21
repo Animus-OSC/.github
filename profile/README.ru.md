@@ -5,8 +5,11 @@
 <p align="center">
   <a href="https://animusosc.com/institute/">Институт</a> &nbsp;·&nbsp;
   <a href="https://animusosc.com/research/">Исследования</a> &nbsp;·&nbsp;
-  <a href="https://animusosc.com/contact/">Связаться</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Animus-OSC" lang="en">English</a>
+  <a href="https://animusosc.com/contact/">Связаться</a>
+  <br />
+  <a href="https://github.com/Animus-OSC" lang="en">English</a> &nbsp;·&nbsp;
+  <strong>Русский</strong> &nbsp;·&nbsp;
+  <a href="https://github.com/Animus-OSC/.github/blob/main/profile/README.ka.md" lang="ka">ქართული</a>
 </p>
 
 **ANIMUS OSC — независимый исследовательский институт.** Мы создаём программы для работы с данными на собственных устройствах, инструменты для воспроизводимых экспериментов и интерактивный атлас Вселенной.
@@ -29,9 +32,12 @@
 
 ## Открытый код
 
-**[Argus Open](https://github.com/Animus-OSC/argus-open)** — экспериментальный прототип. В нём можно запустить демонстрационный тест без подключения к сети и изучить результат. В **[Argus SDK](https://github.com/Animus-OSC/argus-sdk)** опубликованы JSON-схемы для интеграций с указанием версий.
-
-**[DataLab Python SDK](https://github.com/Animus-OSC/animus-datalab-sdk)** связывает эксперимент с конкретной версией набора данных. Для каждого запуска можно сохранить метрики и файлы, чтобы коллеги могли сравнить результаты.
+| Репозиторий | Назначение |
+| :--- | :--- |
+| **[argus-open](https://github.com/Animus-OSC/argus-open)**<br /><sub>[В разработке](https://github.com/Animus-OSC/argus-open/blob/main/docs/STATUS.md)</sub> | Система тестирования на Go для Linux. Запускает заданный набор тестов на Python в изолированной среде без доступа к сети и сохраняет результаты в локальном журнале. |
+| **[argus-sdk](https://github.com/Animus-OSC/argus-sdk)**<br /><sub>[Каталог схем](https://github.com/Animus-OSC/argus-sdk/tree/main/python/src/argus_sdk/schemas)</sub> | Пакет Python без внешних зависимостей. Содержит версионируемые JSON-схемы для задач Argus, планов, подтверждений выполнения и результатов. |
+| **[animus-datalab-sdk](https://github.com/Animus-OSC/animus-datalab-sdk)**<br /><sub>[История версий](https://github.com/Animus-OSC/animus-datalab-sdk/blob/main/CHANGELOG.md)</sub> | Типизированный клиент на Python для машинного обучения. Отслеживает версии наборов данных, запускает эксперименты и передаёт метрики и артефакты. |
+| **[.github](https://github.com/Animus-OSC/.github)**<br /><sub>[Поддержка](https://github.com/Animus-OSC/.github/blob/main/SUPPORT.md)</sub> | Профиль ANIMUS OSC и инструкции о том, как предложить изменения, конфиденциально сообщить об уязвимости или запросить техническую поддержку. |
 
 ---
 

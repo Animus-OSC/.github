@@ -5,8 +5,11 @@
 <p align="center">
   <a href="https://animusosc.com/institute/">Institute</a> &nbsp;·&nbsp;
   <a href="https://animusosc.com/research/">Research</a> &nbsp;·&nbsp;
-  <a href="https://animusosc.com/contact/">Collaborate</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Animus-OSC/.github/blob/main/profile/README.ru.md" lang="ru">Русский</a>
+  <a href="https://animusosc.com/contact/">Collaborate</a>
+  <br />
+  <strong>English</strong> &nbsp;·&nbsp;
+  <a href="https://github.com/Animus-OSC/.github/blob/main/profile/README.ru.md" lang="ru">Русский</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Animus-OSC/.github/blob/main/profile/README.ka.md" lang="ka">ქართული</a>
 </p>
 
 **ANIMUS OSC is an independent research institute.** We build local-first software, tools for reproducible experiments and an interactive atlas of the universe.
@@ -29,9 +32,12 @@ We work with laboratories and engineering teams on [applied projects](https://an
 
 ## Open source
 
-**[Argus Open](https://github.com/Animus-OSC/argus-open)** is an experimental prototype. Run a sample test offline and inspect the recorded result. The **[Argus SDK](https://github.com/Animus-OSC/argus-sdk)** provides versioned JSON schemas for integrations.
-
-The **[DataLab Python SDK](https://github.com/Animus-OSC/animus-datalab-sdk)** connects each experiment to a specific dataset version. Record metrics and artifacts so another researcher can compare runs.
+| Repository | Engineering focus |
+| :--- | :--- |
+| **[argus-open](https://github.com/Animus-OSC/argus-open)**<br /><sub>[In development](https://github.com/Animus-OSC/argus-open/blob/main/docs/STATUS.md)</sub> | A Go test runner for Linux. It runs predefined Python tests offline in an isolated environment and records each result in a local ledger. |
+| **[argus-sdk](https://github.com/Animus-OSC/argus-sdk)**<br /><sub>[Schema catalog](https://github.com/Animus-OSC/argus-sdk/tree/main/python/src/argus_sdk/schemas)</sub> | A dependency-free Python package with versioned JSON schemas for Argus tasks, execution plans, run receipts and outcomes. |
+| **[animus-datalab-sdk](https://github.com/Animus-OSC/animus-datalab-sdk)**<br /><sub>[Release notes](https://github.com/Animus-OSC/animus-datalab-sdk/blob/main/CHANGELOG.md)</sub> | A typed Python client for machine learning pipelines. It tracks dataset versions, dispatches runs and streams metrics and artifacts. |
+| **[.github](https://github.com/Animus-OSC/.github)**<br /><sub>[Support guide](https://github.com/Animus-OSC/.github/blob/main/SUPPORT.md)</sub> | The ANIMUS OSC profile and shared guidelines for contributing code, reporting vulnerabilities privately and requesting technical support. |
 
 ---
 
