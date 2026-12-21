@@ -27,17 +27,21 @@ We work with laboratories and engineering teams on [applied projects](https://an
 | **[Argus](https://github.com/Animus-OSC/argus-open)** | Software testing tools that record each step so engineers can verify the outcome. |
 | **[Advanture](https://animusosc.com/expedition/)** | An interactive journey through stars, nebulae and galaxies mapped from astronomical data. |
 | **[Contour](https://animusosc.com/space/contour/)** | A single chat where you can work with several AI models on code, documents and media. |
-| **[Luka](https://github.com/Animus-OSC/animus-datalab-sdk)** | Tools for tracking and reproducing machine learning experiments. Formerly ML DataLab. |
+| **[Luka](https://github.com/Animus-OSC/luka-sdk)** | Tools for tracking and reproducing machine learning experiments. |
 | **[Sindicate](https://animusosc.com/contact/ "Contact the team about Sindicate")** | A social network inside Space with interest groups, chats and calls. |
 
 ## Open source
 
 | Repository | Engineering focus |
 | :--- | :--- |
-| **[argus-open](https://github.com/Animus-OSC/argus-open)**<br /><sub>[In development](https://github.com/Animus-OSC/argus-open/blob/main/docs/STATUS.md)</sub> | A Go test runner for Linux. It runs predefined Python tests offline in an isolated environment and records each result in a local ledger. |
-| **[argus-sdk](https://github.com/Animus-OSC/argus-sdk)**<br /><sub>[Schema catalog](https://github.com/Animus-OSC/argus-sdk/tree/main/python/src/argus_sdk/schemas)</sub> | A dependency-free Python package with versioned JSON schemas for Argus tasks, execution plans, run receipts and outcomes. |
-| **[animus-datalab-sdk](https://github.com/Animus-OSC/animus-datalab-sdk)**<br /><sub>[Release notes](https://github.com/Animus-OSC/animus-datalab-sdk/blob/main/CHANGELOG.md)</sub> | A typed Python client for machine learning pipelines. It tracks dataset versions, dispatches runs and streams metrics and artifacts. |
-| **[.github](https://github.com/Animus-OSC/.github)**<br /><sub>[Support guide](https://github.com/Animus-OSC/.github/blob/main/SUPPORT.md)</sub> | The ANIMUS OSC profile and shared guidelines for contributing code, reporting vulnerabilities privately and requesting technical support. |
+| **[argus-open](https://github.com/Animus-OSC/argus-open)** | A Go test runner for Linux. It runs predefined Python tests offline in an isolated environment and records each result in a local ledger. |
+| **[argus-sdk](https://github.com/Animus-OSC/argus-sdk)** | A dependency-free Python package with versioned JSON schemas for Argus tasks, execution plans, run receipts and outcomes. |
+| **[luka-sdk](https://github.com/Animus-OSC/luka-sdk)** | A typed Python client for machine learning pipelines. It tracks dataset versions, dispatches runs and streams metrics and artifacts. |
+| **[.github](https://github.com/Animus-OSC/.github)** | The ANIMUS OSC profile and shared guidelines for contributing code, reporting vulnerabilities privately and requesting technical support. |
+
+<p align="center">
+  <sub><a href="https://github.com/Animus-OSC/argus-sdk/tree/main/python/src/argus_sdk/schemas">Argus schemas</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/luka-sdk/blob/main/CHANGELOG.md">Luka release notes</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/.github/blob/main/SUPPORT.md">Technical support</a></sub>
+</p>
 
 ---
 

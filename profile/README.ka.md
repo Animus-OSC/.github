@@ -27,17 +27,21 @@
 | **[Argus](https://github.com/Animus-OSC/argus-open)** | ავტომატური ტესტირების სისტემა, რომელიც თითოეულ ნაბიჯს აღრიცხავს, რათა ინჟინრებმა შედეგის გადამოწმება შეძლონ. |
 | **[Advanture](https://animusosc.com/expedition/)** | ინტერაქტიული მოგზაურობა ვარსკვლავებს, ნისლეულებსა და გალაქტიკებს შორის ასტრონომიული კატალოგების მონაცემებზე დაყრდნობით. |
 | **[Contour](https://animusosc.com/space/contour/)** | საერთო ჩატი, სადაც ხელოვნური ინტელექტის რამდენიმე მოდელთან ერთად კოდზე, დოკუმენტებსა და მედიაფაილებზე მუშაობთ. |
-| **[Luka](https://github.com/Animus-OSC/animus-datalab-sdk)** | ინსტრუმენტები მანქანური სწავლების ექსპერიმენტების აღრიცხვისა და გამეორებისთვის. ადრინდელი სახელწოდება — ML DataLab. |
+| **[Luka](https://github.com/Animus-OSC/luka-sdk)** | ინსტრუმენტები მანქანური სწავლების ექსპერიმენტების აღრიცხვისა და გამეორებისთვის. |
 | **[Sindicate](https://animusosc.com/contact/ "დაუკავშირდით Sindicate-ის გუნდს")** | Space-ის სოციალური ქსელი ჩატებით, ზარებითა და ინტერესთა კლუბებით. |
 
 ## ღია კოდი
 
 | რეპოზიტორია | დანიშნულება |
 | :--- | :--- |
-| **[argus-open](https://github.com/Animus-OSC/argus-open)**<br /><sub>[მუშავდება](https://github.com/Animus-OSC/argus-open/blob/main/docs/STATUS.md)</sub> | Go-ზე დაწერილი ტესტირების სისტემა Linux-ისთვის. Python-ის წინასწარ შერჩეულ ტესტებს იზოლირებულ გარემოში ქსელთან კავშირის გარეშე უშვებს და შედეგებს ადგილობრივ ჟურნალში ინახავს. |
-| **[argus-sdk](https://github.com/Animus-OSC/argus-sdk)**<br /><sub>[სქემების კატალოგი](https://github.com/Animus-OSC/argus-sdk/tree/main/python/src/argus_sdk/schemas)</sub> | Python-ის პაკეტი გარე დამოკიდებულებების გარეშე. შეიცავს Argus-ის დავალებების, გეგმების, შესრულების დასტურებისა და შედეგების JSON-სქემებს. თითოეულ სქემას თავისი ვერსია აქვს. |
-| **[animus-datalab-sdk](https://github.com/Animus-OSC/animus-datalab-sdk)**<br /><sub>[ვერსიების ისტორია](https://github.com/Animus-OSC/animus-datalab-sdk/blob/main/CHANGELOG.md)</sub> | მანქანური სწავლებისთვის განკუთვნილი Python-ის კლიენტი ტიპების ანოტაციებით. აღრიცხავს მონაცემთა ნაკრებების ვერსიებს, უშვებს ექსპერიმენტებს და გადასცემს მეტრიკებსა და არტეფაქტებს. |
-| **[.github](https://github.com/Animus-OSC/.github)**<br /><sub>[მხარდაჭერა](https://github.com/Animus-OSC/.github/blob/main/SUPPORT.md)</sub> | აქ ნახავთ ANIMUS OSC-ის პროფილს და გაიგებთ, როგორ შესთავაზოთ გუნდს ცვლილებები, კონფიდენციალურად აცნობოთ უსაფრთხოების ხარვეზის შესახებ ან მიიღოთ ტექნიკური დახმარება. |
+| **[argus-open](https://github.com/Animus-OSC/argus-open)** | Go-ზე დაწერილი ტესტირების სისტემა Linux-ისთვის. Python-ის წინასწარ შერჩეულ ტესტებს იზოლირებულ გარემოში ქსელთან კავშირის გარეშე უშვებს და შედეგებს ადგილობრივ ჟურნალში ინახავს. |
+| **[argus-sdk](https://github.com/Animus-OSC/argus-sdk)** | Python-ის პაკეტი გარე დამოკიდებულებების გარეშე. შეიცავს Argus-ის დავალებების, გეგმების, შესრულების დასტურებისა და შედეგების JSON-სქემებს. თითოეულ სქემას თავისი ვერსია აქვს. |
+| **[luka-sdk](https://github.com/Animus-OSC/luka-sdk)** | მანქანური სწავლებისთვის განკუთვნილი Python-ის კლიენტი ტიპების ანოტაციებით. აღრიცხავს მონაცემთა ნაკრებების ვერსიებს, უშვებს ექსპერიმენტებს და გადასცემს მეტრიკებსა და არტეფაქტებს. |
+| **[.github](https://github.com/Animus-OSC/.github)** | აქ ნახავთ ANIMUS OSC-ის პროფილს და გაიგებთ, როგორ შესთავაზოთ გუნდს ცვლილებები, კონფიდენციალურად აცნობოთ უსაფრთხოების ხარვეზის შესახებ ან მიიღოთ ტექნიკური დახმარება. |
+
+<p align="center">
+  <sub><a href="https://github.com/Animus-OSC/argus-sdk/tree/main/python/src/argus_sdk/schemas">Argus-ის სქემები</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/luka-sdk/blob/main/CHANGELOG.md">Luka-ს ვერსიების ისტორია</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/.github/blob/main/SUPPORT.md">ტექნიკური მხარდაჭერა</a></sub>
+</p>
 
 ---
 
