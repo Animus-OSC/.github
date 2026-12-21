@@ -45,7 +45,8 @@ We work with laboratories and engineering teams on [applied projects](https://an
   <a href="https://i.bybit.com/1wiabG3W"><img src="https://raw.githubusercontent.com/Animus-OSC/.github/main/profile/assets/bybit-qr.png" width="168" height="168" alt="Scan to support ANIMUS OSC projects via Bybit" /></a>
 </p>
 <p align="center">
-  <a href="https://i.bybit.com/1wiabG3W"><strong>Open in Bybit ↗</strong></a>
+  <a href="https://www.bybit.com/en/sign-up?affiliate_id=169897&amp;group_id=0&amp;group_type=1"><strong>Open in Bybit ↗</strong></a><br />
+  <sub>Sign up via our affiliate link</sub>
 </p>
 
 <p align="center">

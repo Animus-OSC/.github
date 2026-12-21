@@ -45,7 +45,8 @@
   <a href="https://i.bybit.com/1wiabG3W"><img src="https://raw.githubusercontent.com/Animus-OSC/.github/main/profile/assets/bybit-qr.png" width="168" height="168" alt="Отсканируйте QR-код, чтобы поддержать проекты ANIMUS OSC через Bybit" /></a>
 </p>
 <p align="center">
-  <a href="https://i.bybit.com/1wiabG3W"><strong>Открыть в Bybit ↗</strong></a>
+  <a href="https://www.bybit.com/en/sign-up?affiliate_id=169897&amp;group_id=0&amp;group_type=1"><strong>Открыть в Bybit ↗</strong></a><br />
+  <sub>Регистрация по нашей партнёрской ссылке</sub>
 </p>
 
 <p align="center">

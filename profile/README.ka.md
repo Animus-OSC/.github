@@ -45,7 +45,8 @@
   <a href="https://i.bybit.com/1wiabG3W"><img src="https://raw.githubusercontent.com/Animus-OSC/.github/main/profile/assets/bybit-qr.png" width="168" height="168" alt="ANIMUS OSC-ის პროექტების მხარდასაჭერად დაასკანერეთ Bybit-ის QR-კოდი" /></a>
 </p>
 <p align="center">
-  <a href="https://i.bybit.com/1wiabG3W"><strong>Bybit-ში გახსნა ↗</strong></a>
+  <a href="https://www.bybit.com/en/sign-up?affiliate_id=169897&amp;group_id=0&amp;group_type=1"><strong>Bybit-ში გახსნა ↗</strong></a><br />
+  <sub>რეგისტრაცია ჩვენი პარტნიორული ბმულით</sub>
 </p>
 
 <p align="center">
