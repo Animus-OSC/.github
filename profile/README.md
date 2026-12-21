@@ -1,67 +1,48 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Animus-OSC/.github/main/profile/1b473d42-f0e0-4e6a-bc2e-47ffa02c9007.png" width="100%" alt="Animus — secure systems, human control. Engineering company building secure connectivity, AI infrastructure and local-first systems." />
+  <a href="https://animusosc.com/"><img src="https://raw.githubusercontent.com/Animus-OSC/.github/main/profile/assets/animus-osc.webp" width="100%" alt="ANIMUS OSC — Take your time. The universe is endless." /></a>
 </p>
 
 <p align="center">
-  <strong>ENGINEERED FOR TRUST. BUILT FOR CONTROL.</strong>
+  <a href="https://animusosc.com/institute/">Institute</a> &nbsp;·&nbsp;
+  <a href="https://animusosc.com/research/">Research</a> &nbsp;·&nbsp;
+  <a href="https://animusosc.com/contact/">Collaborate</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Animus-OSC/.github/blob/main/profile/README.ru.md" lang="ru">Русский</a>
 </p>
 
-<p align="center">
-  <a href="https://animusosc.com">Website</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Animus-OSC/animus-datalab-sdk">Open-source SDK</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Animus-OSC/.github/blob/main/SECURITY.md">Security</a>
-</p>
+**ANIMUS OSC is an independent research institute.** We build local-first software, tools for reproducible experiments and an interactive atlas of the universe.
 
-**Animus is an engineering company building secure, verifiable infrastructure that keeps people in control.**
+In **Space**, you choose which notes an AI model can read. In the **Endless Expedition**, you can fly to the Orion Nebula and discover what makes its gas glow red.
 
-We design systems at the intersection of secure connectivity, governed AI infrastructure, developer tooling and local-first computing. Our work spans product engineering, protocols and applied research. We build infrastructure that is explainable, accountable and resilient by design.
+We work with laboratories and engineering teams on [applied projects](https://animusosc.com/projects/). Before we build a prototype, we agree on the test it must pass.
 
-We believe good infrastructure should be **understandable, testable and accountable** — not just impressive in a demo.
+## Research projects
 
-## What we build
+| Project | What we build |
+| :--- | :--- |
+| **[Link](https://animusosc.com/link/)** | A private mesh network that connects the devices you trust. |
+| **[Space](https://animusosc.com/about/space/)** | A personal workspace for files, notes, media and calendars on your own devices. |
+| **[Argus](https://github.com/Animus-OSC/argus-open)** | Software testing tools that record each step so engineers can verify the outcome. |
+| **[Advanture](https://animusosc.com/expedition/)** | An interactive journey through stars, nebulae and galaxies mapped from astronomical data. |
+| **[Contour](https://animusosc.com/space/contour/)** | A single chat where you can work with several AI models on code, documents and media. |
+| **[Luka](https://github.com/Animus-OSC/animus-datalab-sdk)** | Tools for tracking and reproducing machine learning experiments. Formerly ML DataLab. |
+| **[Sindicate](https://animusosc.com/contact/ "Contact the team about Sindicate")** | A social network inside Space with interest groups, chats and calls. |
 
-| Area | Focus | Public maturity |
-| :--- | :--- | :--- |
-| **Animus Link** | Secure connectivity and managed access, with cryptographic identity, encrypted transport and clearly bounded authority. | Research / pre-release; no public production-v1 claim. |
-| **Animus DataLab** | Governed machine-learning workflows, dataset and experiment lineage, auditable execution and reproducible evidence. | [Python SDK publicly available](https://github.com/Animus-OSC/animus-datalab-sdk). |
-| **AOS / Personal Cell** | Local-first, user-controlled computing with replaceable models, devices and external services. | Research direction. |
-| **Animus University & Adventure** | Engineering education connecting primary sources, experiments, simulations and interactive learning. | Education / research direction. |
+## Open source
 
-These are **distinct initiatives with different release boundaries**. A research direction is not a shipped product, and a public client SDK does not imply that its private platform is publicly deployed or available.
+**[Argus Open](https://github.com/Animus-OSC/argus-open)** is an experimental prototype. Run a sample test offline and inspect the recorded result. The **[Argus SDK](https://github.com/Animus-OSC/argus-sdk)** provides versioned JSON schemas for integrations.
 
-## Open-source engineering
-
-### [Animus DataLab Python SDK](https://github.com/Animus-OSC/animus-datalab-sdk)
-
-A typed Python integration layer for governed ML and research workflows. It provides dataset and experiment operations, project-scoped run dispatch, signed CI provenance and bounded artifact I/O.
-
-- Zero required runtime dependencies; PEP 561 typing.
-- Explicit request identity, validation and predictable error handling.
-- Streaming and optional integrity verification for large artifacts.
-- Versioned API compatibility, tests and release documentation.
-
-**Published scope:** the SDK is open source under Apache-2.0. The DataLab server and execution infrastructure are separate and not published by this repository.
-
-## How we engineer
-
-**Human authority first.** Identity, policy and permissions belong to explicit system boundaries; model output does not become authority by itself.
-
-**Evidence before claims.** We distinguish implemented behavior, tested releases, prototypes and target architecture. Compatibility and operational guarantees should be tied to specific revisions.
-
-**Security as a foundation.** Authentication, encrypted communication, least privilege, failure handling and recovery are architecture decisions — not launch-day additions.
-
-**Reproducibility over spectacle.** Traceable inputs, versioned contracts, observable execution and honest failure states matter more than vague automation claims.
-
-**Open source with intent.** We publish code when its license, security boundary, maturity and documentation are ready for external use and review.
-
-## Work with us
-
-Start with the documentation and maturity notes of the repository you are interested in. Repository-local README, CONTRIBUTING, LICENSE and SECURITY files take precedence over general organization guidance.
-
-For security concerns, use the affected repository's **private vulnerability-reporting** process instead of opening a public issue. General guidance is available in our [security policy](https://github.com/Animus-OSC/.github/blob/main/SECURITY.md).
-
-Explore [our public repositories](https://github.com/orgs/Animus-OSC/repositories) or visit [animusosc.com](https://animusosc.com) for the wider Animus ecosystem.
+The **[DataLab Python SDK](https://github.com/Animus-OSC/animus-datalab-sdk)** connects each experiment to a specific dataset version. Record metrics and artifacts so another researcher can compare runs.
 
 ---
 
-<p align="center"><sub>ANIMUS / SECURE CONNECTIVITY · REPRODUCIBLE INFRASTRUCTURE · HUMAN-CONTROLLED SYSTEMS</sub></p>
+<h3 align="center">Support independent research</h3>
+<p align="center">
+  <a href="https://i.bybit.com/1wiabG3W"><img src="https://raw.githubusercontent.com/Animus-OSC/.github/main/profile/assets/bybit-qr.png" width="168" height="168" alt="Scan to support ANIMUS OSC projects via Bybit" /></a>
+</p>
+<p align="center">
+  <a href="https://i.bybit.com/1wiabG3W"><strong>Open in Bybit ↗</strong></a>
+</p>
+
+<p align="center">
+  <sub><a href="https://animusosc.com/">animusosc.com</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/.github/blob/main/CONTRIBUTING.md">Contributing</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/.github/blob/main/SECURITY.md">Security</a></sub>
+</p>
