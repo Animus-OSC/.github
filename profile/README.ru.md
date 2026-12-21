@@ -37,7 +37,6 @@
 | **[argus-connection](https://github.com/Animus-OSC/argus-connection)** | Система тестирования на Go для Linux. Запускает заданный набор тестов на Python в изолированной среде без доступа к сети и сохраняет результаты в локальном журнале. |
 | **[argus-sdk](https://github.com/Animus-OSC/argus-sdk)** | Пакет Python без внешних зависимостей. Содержит версионируемые JSON-схемы для задач Argus, планов, подтверждений выполнения и результатов. |
 | **[luka-sdk](https://github.com/Animus-OSC/luka-sdk)** | Типизированный клиент на Python для машинного обучения. Отслеживает версии наборов данных, запускает эксперименты и передаёт метрики и артефакты. |
-| **[.github](https://github.com/Animus-OSC/.github)** | Профиль ANIMUS OSC и инструкции о том, как предложить изменения, конфиденциально сообщить об уязвимости или запросить техническую поддержку. |
 
 <p align="center">
   <sub><a href="https://github.com/Animus-OSC/argus-sdk/tree/main/python/src/argus_sdk/schemas">Схемы Argus</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/luka-sdk/blob/main/CHANGELOG.md">История версий Luka</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/.github/blob/main/SUPPORT.md">Техническая поддержка</a></sub>
