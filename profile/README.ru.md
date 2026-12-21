@@ -38,10 +38,6 @@
 | **[argus-sdk](https://github.com/Animus-OSC/argus-sdk)** | Пакет Python без внешних зависимостей. Содержит версионируемые JSON-схемы для задач Argus, планов, подтверждений выполнения и результатов. |
 | **[luka-sdk](https://github.com/Animus-OSC/luka-sdk)** | Типизированный клиент на Python для машинного обучения. Отслеживает версии наборов данных, запускает эксперименты и передаёт метрики и артефакты. |
 
-<p align="center">
-  <sub><a href="https://github.com/Animus-OSC/argus-sdk/tree/main/python/src/argus_sdk/schemas">Схемы Argus</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/luka-sdk/blob/main/CHANGELOG.md">История версий Luka</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/.github/blob/main/SUPPORT.md">Техническая поддержка</a></sub>
-</p>
-
 ---
 
 <h3 align="center">Поддержать независимые исследования</h3>

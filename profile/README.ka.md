@@ -38,10 +38,6 @@
 | **[argus-sdk](https://github.com/Animus-OSC/argus-sdk)** | Python-ის პაკეტი გარე დამოკიდებულებების გარეშე. შეიცავს Argus-ის დავალებების, გეგმების, შესრულების დასტურებისა და შედეგების JSON-სქემებს. თითოეულ სქემას თავისი ვერსია აქვს. |
 | **[luka-sdk](https://github.com/Animus-OSC/luka-sdk)** | მანქანური სწავლებისთვის განკუთვნილი Python-ის კლიენტი ტიპების ანოტაციებით. აღრიცხავს მონაცემთა ნაკრებების ვერსიებს, უშვებს ექსპერიმენტებს და გადასცემს მეტრიკებსა და არტეფაქტებს. |
 
-<p align="center">
-  <sub><a href="https://github.com/Animus-OSC/argus-sdk/tree/main/python/src/argus_sdk/schemas">Argus-ის სქემები</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/luka-sdk/blob/main/CHANGELOG.md">Luka-ს ვერსიების ისტორია</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/.github/blob/main/SUPPORT.md">ტექნიკური მხარდაჭერა</a></sub>
-</p>
-
 ---
 
 <h3 align="center">მხარი დაუჭირეთ დამოუკიდებელ კვლევებს</h3>

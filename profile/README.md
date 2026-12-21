@@ -38,10 +38,6 @@ We work with laboratories and engineering teams on [applied projects](https://an
 | **[argus-sdk](https://github.com/Animus-OSC/argus-sdk)** | A dependency-free Python package with versioned JSON schemas for Argus tasks, execution plans, run receipts and outcomes. |
 | **[luka-sdk](https://github.com/Animus-OSC/luka-sdk)** | A typed Python client for machine learning pipelines. It tracks dataset versions, dispatches runs and streams metrics and artifacts. |
 
-<p align="center">
-  <sub><a href="https://github.com/Animus-OSC/argus-sdk/tree/main/python/src/argus_sdk/schemas">Argus schemas</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/luka-sdk/blob/main/CHANGELOG.md">Luka release notes</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/.github/blob/main/SUPPORT.md">Technical support</a></sub>
-</p>
-
 ---
 
 <h3 align="center">Support independent research</h3>
