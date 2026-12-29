@@ -2,10 +2,13 @@
   <a href="https://animusosc.com/"><img src="profile/assets/animus-osc.webp" width="100%" alt="ANIMUS OSC — Take your time. The universe is endless." /></a>
 </p>
 
-## ANIMUS OSC on GitHub
+<a id="animus-osc-on-github"></a>
+<p align="center">
+  <a href="profile/README.md">English</a> &nbsp;·&nbsp;
+  <a href="profile/README.ru.md">Русский</a> &nbsp;·&nbsp;
+  <a href="profile/README.ka.md">ქართული</a>
+</p>
 
-Explore the institute and its projects in [English](profile/README.md), [Русский](profile/README.ru.md) or [ქართული](profile/README.ka.md).
-
-This repository contains the organization profile and shared community guidelines.
+## Community guidelines
 
 [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Support](SUPPORT.md)
